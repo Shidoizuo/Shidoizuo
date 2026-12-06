@@ -66,6 +66,7 @@ Game development has been a childhood dream that never really left.
 ### Generative AI
 
 <img src="https://img.shields.io/badge/Hugging%20Face-0B0E14?style=for-the-badge&logo=huggingface&logoColor=7EE787" />
+<img src="https://img.shields.io/badge/OpenRouter-0B0E14?style=for-the-badge&logo=openrouter&logoColor=7EE787" />
 <img src="https://img.shields.io/badge/LangChain-0B0E14?style=for-the-badge&logo=langchain&logoColor=7EE787" />
 <img src="https://img.shields.io/badge/Ollama-0B0E14?style=for-the-badge&logo=ollama&logoColor=7EE787" />
 
